@@ -37,7 +37,7 @@
     "globals": "^16.5.0",
     "prettier": "^3.6.2",
     "secretlint": "^4.2.0",
-    "stylelint-config-standard-scss": "^13.1.0"
+    "stylelint-config-standard-scss": "^18.0.0"
   },
   "overrides": {
     "minimatch": "^11.0.1"
