@@ -1,4 +1,21 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["config:recommended", "group:allNonMajor", "schedule:weekly"]
+  "extends": ["config:recommended", "group:allNonMajor", "schedule:weekly"],
+  "automerge": false,
+  "automergeType": "pr",
+  "ignoreTests": false,
+  "platformAutomerge": false,
+  "packageRules": [
+    {
+      "description": "Automerge patch and minor updates after checks, unless a later operational hold applies",
+      "matchUpdateTypes": ["minor", "patch"],
+      "automerge": true
+    },
+    {
+      "description": "Major and replacement updates require review",
+      "matchUpdateTypes": ["major", "replacement"],
+      "automerge": false,
+      "dependencyDashboardApproval": true
+    }
+  ]
 }
